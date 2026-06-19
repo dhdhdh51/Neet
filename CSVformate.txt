@@ -1,0 +1,8 @@
+question	Yes
+option_a	Yes
+option_b	Yes
+option_c	Yes
+option_d	Yes
+correct	Yes (A-D, 1-4, or option text)
+explanation	Optional
+subject	Optional (section name, e.g. Reasoning)
